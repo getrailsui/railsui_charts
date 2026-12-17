@@ -6,6 +6,11 @@ public API may change between minor versions.
 
 ## [Unreleased]
 
+### Changed
+
+- The importmap pin suggested by the installer and the docs is now ApexCharts
+  3.54.1, up from 3.45.2. The supported peer range is unchanged.
+
 ### Fixed
 
 - Releases must now start from a clean, current `main` branch and use the Yarn

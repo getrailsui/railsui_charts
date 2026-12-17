@@ -23,7 +23,7 @@ yarn add apexcharts
 
 ```ruby
 # No-build / importmap
-pin "apexcharts", to: "https://esm.sh/apexcharts@3.45.2"
+pin "apexcharts", to: "https://esm.sh/apexcharts@3.54.1"
 ```
 
 ## Preferred helpers

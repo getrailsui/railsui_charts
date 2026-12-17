@@ -88,7 +88,7 @@ module RailsuiCharts
 
         if importmap?
           say "ApexCharts is a peer dependency; pin it too:", :cyan
-          say '  pin "apexcharts", to: "https://esm.sh/apexcharts@3.45.2"', :cyan
+          say '  pin "apexcharts", to: "https://esm.sh/apexcharts@3.54.1"', :cyan
           say ""
         elsif File.exist?(File.join(destination_root, TAILWIND_ENTRY))
           say "Prefer the CSS inside your Tailwind build? Once the package is", :cyan
