@@ -6,6 +6,8 @@ public API may change between minor versions.
 
 ## [Unreleased]
 
+## [0.2.4]
+
 ### Changed
 
 - The importmap pin suggested by the installer and the docs is now ApexCharts
@@ -201,7 +203,8 @@ First release.
   reachable only by hovering a mark
 - Animation stops when the reader has asked for reduced motion
 
-[Unreleased]: https://github.com/getrailsui/railsui_charts/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/getrailsui/railsui_charts/compare/v0.2.4...HEAD
+[0.2.4]: https://github.com/getrailsui/railsui_charts/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/getrailsui/railsui_charts/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/getrailsui/railsui_charts/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/getrailsui/railsui_charts/compare/v0.2.0...v0.2.1
