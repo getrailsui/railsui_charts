@@ -88,7 +88,7 @@ dependency, so pin that:
 
 ```ruby
 # config/importmap.rb
-pin "apexcharts", to: "https://esm.sh/apexcharts@3.45.2"
+pin "apexcharts", to: "https://esm.sh/apexcharts@3.54.1"
 ```
 
 ```js
